@@ -16,7 +16,19 @@ const double countyTax = .02;
 
 int main()
 {
+    double stateTax;
+    double countyTax;
     double itemCost = 95.00;
+
+    cout << "Please enter the state tax (as a decimal point): ";
+    cin >> stateTax;
+    cout <<endl<< "Please enter the county tax (as a decimal point): ";
+    cin >> countyTax;
+    cout <<endl<< "What is the cost of the item you are purchasing? ";
+    cin >> itemCost;
+
+
+    
     double totaltax = itemCost * stateTax + itemCost * countyTax;
     double totalCost = totaltax + itemCost;
 
