@@ -32,7 +32,7 @@ int main()
     double totaltax = itemCost * stateTax + itemCost * countyTax;
     double totalCost = totaltax + itemCost;
 
-    cout << "The cost of the item is $" << itemCost; "\n";
+    cout << "The cost of the item is $ " << itemCost; "\n";
     cout << "The total tax including a sales tax of " << stateTax<< endl;
     cout << " and a county tax of " << countyTax << endl;
     cout << "You owe the store a total of " << totalCost;
